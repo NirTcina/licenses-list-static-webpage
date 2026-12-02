@@ -29,4 +29,4 @@ First release.
 
 ### Known limitations
 
-- The Chinese README translation is not part of this release.
+~~The Chinese README translation is not part of this release.~~
